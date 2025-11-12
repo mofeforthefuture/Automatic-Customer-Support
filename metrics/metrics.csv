@@ -1,0 +1,3 @@
+timestamp,prompt_tokens,completion_tokens,total_tokens,latency_ms,cost
+
+2025-11-12 11:30:06,77,81,158,3257.70,0.000024
